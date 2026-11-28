@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-11-28T21:16:51.358998+00:00",
+  "run_id": "45005146649",
+  "run_url": "https://github.com/anishp55/lemonade/actions/runs/45005146649",
+  "repo": "anishp55/lemonade",
+  "repo_url": "https://github.com/anishp55/lemonade",
+  "actions_url": "https://github.com/anishp55/lemonade/actions/workflows/benchmark-regression.yml",
+  "commit": "4d0568a13bd11a80b6287c759ead45bdac3a3596",
+  "lemonade_version": null,
+  "lemonade_versions_seen": [],
+  "systems": [],
+  "experimental_forks": [
+    "llamacpp-hrx",
+    "halo-box-strix"
+  ],
+  "by_model_scenario": {},
+  "history": {}
+}
